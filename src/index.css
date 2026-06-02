@@ -1,0 +1,168 @@
+/* ==========================================================================
+   1. ESTILOS GLOBALES Y FONDO INSTITUCIONAL (INACAP)
+   ========================================================================== */
+body {
+  background-color: #f4f6f9; /* Fondo gris claro limpio, estilo portal académico */
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #333333;
+}
+
+.contenedor-principal {
+  max-width: 650px; /* Centra y acota el ancho para que no se desarme en pantallas grandes */
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Título Principal con el Rojo Oficial de INACAP */
+h1 {
+  color: #E2231A; /* Rojo INACAP */
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 3px solid #E2231A;
+  padding-bottom: 10px;
+}
+
+/* Subtítulos de las secciones */
+h2 {
+  color: #1e293b;
+  font-size: 1.4rem;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+/* ==========================================================================
+   2. ESTILOS DEL FORMULARIO DE REGISTRO
+   ========================================================================== */
+.formulario {
+  background-color: #ffffff; /* Fondo blanco para contrastar con el fondo gris */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sombra suave */
+  border-top: 4px solid #E2231A; /* Línea roja superior decorativa */
+}
+
+.grupo-input {
+  margin-bottom: 18px;
+}
+
+.grupo-input label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+/* Estilo unificado para cajas de texto, selección y área de comentarios */
+.grupo-input input,
+.grupo-input select,
+.grupo-input textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #333;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Efecto cuando el estudiante hace clic para escribir */
+.grupo-input input:focus,
+.grupo-input select:focus,
+.grupo-input textarea:focus {
+  outline: none;
+  border-color: #E2231A; /* Cambia a rojo al enfocar */
+  box-shadow: 0 0 0 3px rgba(226, 35, 26, 0.15);
+}
+
+.grupo-input textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Botón de envío - Rojo INACAP */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #E2231A;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background-color: #b81c14; /* Rojo un poco más oscuro al pasar el mouse */
+}
+
+/* Alertas de error de seguridad */
+.mensaje-error {
+  background-color: #fef2f2;
+  color: #dc2626;
+  border-left: 4px solid #dc2626;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   3. CUADRO DE REGISTRADOS (TARJETAS NEGRAS SOLICITADAS)
+   ========================================================================== */
+.lista-contenedor {
+  margin-top: 20px;
+}
+
+/* La tarjeta del estudiante ahora es completamente negra */
+.tarjeta-estudiante {
+  background-color: #111111; /* Negro sólido */
+  color: #ffffff; /* Texto blanco para legibilidad */
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  border-left: 4px solid #E2231A; /* Detalle rojo INACAP al costado izquierdo */
+}
+
+/* Organiza los textos dentro de la tarjeta negra */
+.tarjeta-estudiante p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #222222; /* Línea divisoria muy sutil entre datos */
+  padding-bottom: 6px;
+}
+
+/* Destaca las etiquetas de los datos */
+.tarjeta-estudiante p strong {
+  color: #94a3b8; /* Gris claro para los títulos de los datos (Nombre, Rut, etc) */
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+/* Botón eliminar dentro de la tarjeta negra */
+.tarjeta-estudiante button {
+  margin-top: 12px;
+  background-color: #334155; /* Gris oscuro para no competir con el rojo */
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.tarjeta-estudiante button:hover {
+  background-color: #dc2626; /* Se vuelve rojo de destrucción al pasar el mouse */
+}
